@@ -1,0 +1,20 @@
+# Real-Time 3D Hand Gesture Recognition Engine
+# Requirements
+
+# Core dependencies
+opencv-python>=4.8.0
+numpy>=1.24.0
+mediapipe>=0.10.0
+
+# Machine Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 3D Rendering (optional - for desktop 3D view)
+PyOpenGL>=3.1.6
+PyOpenGL-accelerate>=3.1.6
+glfw>=2.6.0
+
+# Utilities
+dataclasses; python_version < "3.7"
+typing-extensions>=4.0.0
